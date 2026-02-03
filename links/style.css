@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navlogo{
+    width: 80px;
+    border-radius: 20px;
+}
+h3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.nav-link{
+    transform: 0.5s;
+}
+.nav-link:hover{
+    background: black;
+    color: #fff !important;
+    border-radius: 10px;
+}
+.product-img{
+    overflow: hidden;
+}
+.product-img img{
+   transition: transform 0.3s ease-in-out;
+}
+.product-img img:hover{
+    transform: scale(1.1);
+}
+.social-icon{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 18px;
+    background-color: #fff;
+}
+.social-icon:hover{
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.fotter-list{
+    list-style: none;
+   
+}
+.fotter-list li a{
+    text-decoration: none;
+    color: black;
+}
